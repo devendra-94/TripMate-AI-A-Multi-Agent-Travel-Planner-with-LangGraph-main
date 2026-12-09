@@ -27,6 +27,16 @@ from tools.tavily_tool import tavily_search
 from tools.flight_tool import search_flights
 
 
+load_dotenv(override=True)
+
+os.environ["LANGSMITH_TRACING"] = "true"
+os.environ["LANGSMITH_ENDPOINT"] = "https://api.smith.langchain.com"
+
+print("LangSmith tracing:", os.getenv("LANGSMITH_TRACING"))
+print("LangSmith endpoint:", os.getenv("LANGSMITH_ENDPOINT"))
+print("LangSmith project:", os.getenv("LANGSMITH_PROJECT"))
+print("API key loaded:", bool(os.getenv("LANGSMITH_API_KEY")))
+
 def get_database_url():
     database_url = os.getenv("DATABASE_URL")
 
