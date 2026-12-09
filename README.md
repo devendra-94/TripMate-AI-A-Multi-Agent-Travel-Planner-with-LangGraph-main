@@ -77,6 +77,20 @@ python -m venv .venv
 source .venv/bin/activate   # On Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
+## Conda run application
+1. create conda environment
+conda create -n travel python=3.11 -y
+
+2. activate conda environment
+conda activate travel
+
+3. install requirment txt file 
+pip install -r requirements.txt
+
+4. Run application
+   python app.py
+
+
 
 ## Running the App
 
